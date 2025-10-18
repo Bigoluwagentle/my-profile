@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile Card[Abdulmalik]</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <article data-testid="test-profile-card" id="Container">
+        <section>
+            <img src="mypic.jpg" alt="mypic" data-testid="test-user-avatar">
+            <nav>
+                <header>
+                    <h1 data-testid="test-user-name">Abdulrosheed Abdulmalik</h1>
+                    <p>Senior Frontend Engineer</p>
+                    <p data-testid="test-user-bio">I build fast and delightful user interfaces with a strong focus on semantic markup and progressive enhancement using modern frameworks, libraries, and languages.</p>
+                    <li data-testid="test-user-time">Current Time in (ms): <span id="time">16666666666666666666</span></li>
+                </header>
+
+                <aside>
+                    <div>
+                       <h4>Experience</h4> 
+                       <p>3+</p>
+                    </div>
+                    <div>
+                        <h4>Project</h4>
+                        <p>100+</p>
+                    </div>
+                    <div>
+                        <h4>School</h4>
+                        <p>University of Ibadan</p>
+                    </div>
+                    
+                </aside>
+
+                <section data-testid="test-user-social-links">
+                    <button data-testid="test-user-social-Twiiter" onclick='addUrl("https://x.com/broskiprop94216")'>Twiiter</button>
+                    <button data-testid="test-user-social-Whatsapp" onclick='addUrl("https://wa.me/9076956531")'>Whatsapp</button>
+                    <button data-testid="test-user-social-Website" onclick='addUrl("https://abdulmalik-portfolio-steel.vercel.app")'>Website</button>
+                    <button id="follow">Follow</button>
+                </section>
+
+                <article>
+                    <section>
+                        <h3>Hobbies</h3>
+                        <ul data-testid="test-user-hobbies">
+                            <li>Coding</li>
+                            <li>Reading</li>
+                            <li>Design</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h3>Dislikes</h3>
+                        <ul data-testid="test-user-dislikes">
+                            <li>Slow Internet</li>
+                            <li>Messy Code</li>
+                            <li>Bad UX</li>
+                        </ul>
+                    </section>
+                </article>
+                
+            </nav>
+        </section>
+    </article>
+</body>
+<script src="app.js"></script>
+</html>
