@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <div id="contact">
+        <header>
+            <h2>Abdulmalik</h2>
+            <nav>
+                <a href="index.html">HOME</a>
+                <a href="about.html">ABOUT</a>
+                <a href="#">CONTACT</a>
+            </nav>
+        </header>
+
+        <section id="sucessContainer">
+            <p id="success" data-testid="test-contact-success"></p>
+            <button id="back">Go Back</button>
+        </section>
+        <form>
+            <legend>Contact</legend>
+            <nav>
+                <label for="name" data-testid="test-contact-name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your Full Name" >
+                <p class="error" data-testid="test-contact-error-full name"></p>
+            </nav>
+
+            <nav>
+                <label for="email" data-testid="test-contact-email">Email</label>
+                <input type="text" id="email" placeholder="Enter your Email Address">
+                <p class="error" data-testid="test-contact-error-email"></p>
+            </nav>
+
+            <nav>
+                <label for="subject" data-testid="test-contact-subject">Subject</label>
+                <input type="text" id="subject" placeholder="Input your subject" >
+                <p class="error" data-testid="test-contact-error-subject"></p>
+            </nav>
+
+            <nav>
+                <label for="message" data-testid="test-contact-message">Message</label>
+                <textarea id="message" placeholder="Message" ></textarea>
+                <p class="error" data-testid="test-contact-error-message"></p>
+            </nav>
+
+            <nav>
+                <button type="submit" data-testid="test-contact-submit">Submit</button>
+            </nav>
+
+        </form>
+    </div>
+</body>
+
+<script src="contact.js"></script>
+</html>
